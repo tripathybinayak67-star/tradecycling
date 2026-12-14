@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "tradecycling",
+	"version": "${version}",
+	"name": "TradeCycling",
+	"description": "Adds a button in the villager trading screen to re-roll novice trades without breaking and placing workstations.",
+	"authors": [
+		"TradeCycling"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/tradecycling",
+		"sources": "https://github.com/tradecycling/tradecycling"
+	},
+	"license": "MIT",
+	"icon": "assets/tradecycling/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.tradecycling.TradeCycling"
+		],
+		"client": [
+			"dev.tradecycling.client.TradeCyclingClient"
+		]
+	},
+	"mixins": [
+		"tradecycling.mixins.json",
+		{
+			"config": "tradecycling.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": "*",
+		"fabric-api": "*",
+		"minecraft": ">=26.1 <=26.4",
+		"java": ">=25"
+	}
+}

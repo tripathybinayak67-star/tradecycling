@@ -1,0 +1,5 @@
+{
+	"gui.tradecycling.cycle": "Cycle Trades",
+	"gui.tradecycling.cycle.tooltip": "Re-roll novice trades",
+	"gui.tradecycling.cycle.locked": "Trades are locked after trading"
+}
